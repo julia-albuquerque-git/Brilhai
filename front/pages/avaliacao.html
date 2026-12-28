@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Avaliação
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/avaliacao.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<main class="review-container">
+
+
+
+
+
+<header class="review-header">
+
+
+    <h1>
+
+        Avaliar profissional
+
+    </h1>
+
+
+
+    <p>
+
+        Conte como foi sua experiência
+
+    </p>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+
+<section class="review-card">
+
+
+
+
+
+<h2>
+
+    Sua nota
+
+</h2>
+
+
+
+
+
+
+
+<div class="stars">
+
+
+    <span
+
+        class="star"
+
+        onclick="selecionarNota(1)"
+
+    >
+
+        ★
+
+    </span>
+
+
+
+
+    <span
+
+        class="star"
+
+        onclick="selecionarNota(2)"
+
+    >
+
+        ★
+
+    </span>
+
+
+
+
+    <span
+
+        class="star"
+
+        onclick="selecionarNota(3)"
+
+    >
+
+        ★
+
+    </span>
+
+
+
+
+    <span
+
+        class="star"
+
+        onclick="selecionarNota(4)"
+
+    >
+
+        ★
+
+    </span>
+
+
+
+
+    <span
+
+        class="star"
+
+        onclick="selecionarNota(5)"
+
+    >
+
+        ★
+
+    </span>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<textarea
+
+    id="comentario"
+
+    placeholder="Escreva sua avaliação..."
+
+></textarea>
+
+
+
+
+
+
+
+
+<button
+
+    class="send-button"
+
+    onclick="enviarAvaliacao()"
+
+>
+
+
+Enviar avaliação
+
+
+</button>
+
+
+
+
+
+
+
+</section>
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+<script src="../js/api.js"></script>
+
+
+<script src="../js/avaliacao.js"></script>
+
+
+
+</body>
+
+
+
+</html>

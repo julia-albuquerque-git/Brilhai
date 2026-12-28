@@ -1,0 +1,335 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+
+}
+
+
+
+
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+
+.provider-container {
+
+
+    width: 100%;
+
+
+    max-width: 430px;
+
+
+    min-height: 100vh;
+
+
+    margin: 0 auto;
+
+
+    padding: 25px 20px;
+
+
+    padding-bottom: 40px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+
+.provider-header {
+
+
+    text-align: center;
+
+
+    margin-bottom: 25px;
+
+
+
+}
+
+
+
+.provider-photo {
+
+
+    width: 100px;
+
+
+    height: 100px;
+
+
+    background-color: #D8BC7A;
+
+
+    border-radius: 50%;
+
+
+    display: flex;
+
+
+    justify-content: center;
+
+
+    align-items: center;
+
+
+    margin: auto;
+
+
+    font-size: 40px;
+
+
+
+}
+
+
+
+
+
+.provider-header h1 {
+
+
+    margin-top: 15px;
+
+
+    font-size: 24px;
+
+
+
+}
+
+
+
+
+
+
+/* ===========================
+   ESTATÍSTICAS
+=========================== */
+
+
+.stats {
+
+
+    display: flex;
+
+
+    gap: 10px;
+
+
+    margin-bottom: 25px;
+
+
+
+}
+
+
+
+
+
+.stat-card {
+
+
+    background-color: white;
+
+
+    border-radius: 20px;
+
+
+    flex: 1;
+
+
+    padding: 15px;
+
+
+    text-align: center;
+
+
+
+}
+
+
+
+
+
+.stat-card h2 {
+
+
+    color: #70452C;
+
+
+}
+
+
+
+
+
+
+.stat-card p {
+
+
+    font-size: 13px;
+
+
+    color: #806B59;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   SERVIÇOS
+=========================== */
+
+
+.section-title {
+
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+
+
+.services {
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    gap: 15px;
+
+
+
+}
+
+
+
+
+
+.service-card {
+
+
+    background-color: white;
+
+
+    border-radius: 25px;
+
+
+    padding: 18px;
+
+
+
+}
+
+
+
+
+
+.service-card h3 {
+
+
+    margin-bottom: 8px;
+
+
+}
+
+
+
+
+
+.service-card p {
+
+
+    color: #806B59;
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+
+.add-button {
+
+
+    width: 100%;
+
+
+    height: 50px;
+
+
+    background-color: #70452C;
+
+
+    color: white;
+
+
+    border: none;
+
+
+    border-radius: 30px;
+
+
+    margin-top: 20px;
+
+
+    font-size: 17px;
+
+
+
+}

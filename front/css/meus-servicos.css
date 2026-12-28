@@ -1,0 +1,266 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5EFE3;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4A2E20;
+}
+
+.meus-servicos-container {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding-bottom: 30px;
+}
+
+
+/* =========================
+   TOPO
+========================= */
+
+.topo {
+    background-color: white;
+
+    display: flex;
+    align-items: center;
+
+    gap: 15px;
+
+    padding: 20px;
+
+    border-radius: 0 0 25px 25px;
+}
+
+.botao-voltar {
+    width: 42px;
+    height: 42px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    color: #4A2E20;
+
+    font-size: 23px;
+
+    cursor: pointer;
+}
+
+.titulo-area h1 {
+    font-size: 22px;
+}
+
+.titulo-area p {
+    margin-top: 5px;
+
+    font-size: 13px;
+
+    color: #806B59;
+}
+
+
+/* =========================
+   AÇÕES
+========================= */
+
+.acoes {
+    padding: 20px;
+}
+
+.botao-novo {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 16px;
+
+    background-color: #4A2E20;
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.botao-novo span {
+    font-size: 20px;
+
+    margin-right: 5px;
+}
+
+
+/* =========================
+   LISTA
+========================= */
+
+.lista-servicos {
+    padding: 0 20px;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.servico-card {
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 18px;
+
+    margin-bottom: 15px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.servico-topo {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    gap: 10px;
+}
+
+.servico-titulo {
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #4A2E20;
+}
+
+.servico-status {
+    padding: 5px 9px;
+
+    border-radius: 10px;
+
+    font-size: 11px;
+
+    font-weight: bold;
+}
+
+.status-ativo {
+    background-color: #E5F2E5;
+
+    color: #3F713F;
+}
+
+.status-inativo {
+    background-color: #F5DDDD;
+
+    color: #8A4141;
+}
+
+
+/* =========================
+   DESCRIÇÃO
+========================= */
+
+.servico-descricao {
+    margin-top: 10px;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+
+    color: #806B59;
+}
+
+
+/* =========================
+   PREÇO
+========================= */
+
+.servico-preco {
+    margin-top: 14px;
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    color: #4A2E20;
+}
+
+
+/* =========================
+   DATA
+========================= */
+
+.servico-data {
+    margin-top: 5px;
+
+    font-size: 11px;
+
+    color: #A08D7A;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+.servico-acoes {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 16px;
+}
+
+.botao-editar,
+.botao-excluir {
+    flex: 1;
+
+    padding: 11px;
+
+    border-radius: 12px;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.botao-editar {
+    border: 1px solid #D8BC7A;
+
+    background-color: transparent;
+
+    color: #4A2E20;
+}
+
+.botao-excluir {
+    border: none;
+
+    background-color: #F5DDDD;
+
+    color: #8A4141;
+}
+
+
+/* =========================
+   ESTADOS
+========================= */
+
+.carregando,
+.sem-servicos,
+.erro {
+    padding: 40px 20px;
+
+    text-align: center;
+
+    color: #806B59;
+}

@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Meu Perfil
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/perfil.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+    <main class="profile-container">
+
+
+
+
+
+        <header class="profile-header">
+
+
+            <div class="profile-photo">
+
+
+                👤
+
+
+            </div>
+
+
+
+
+            <h1 id="nome-titulo">
+
+
+                Meu Perfil
+
+
+            </h1>
+
+
+
+        </header>
+
+
+
+
+
+
+
+
+        <section class="profile-card">
+
+
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Nome
+
+                </label>
+
+
+
+                <input
+
+                    type="text"
+
+                    id="nome"
+
+                >
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Email
+
+                </label>
+
+
+
+                <input
+
+                    type="email"
+
+                    id="email"
+
+                >
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    CPF
+
+                </label>
+
+
+
+                <input
+
+                    type="text"
+
+                    id="cpf"
+
+                    disabled
+
+                >
+
+
+            </div>
+
+
+
+
+
+
+
+            <div class="form-group">
+
+
+                <label>
+
+                    Telefone
+
+                </label>
+
+
+
+                <input
+
+                    type="text"
+
+                    id="telefone"
+
+                >
+
+
+            </div>
+
+
+
+
+
+
+
+            <button
+
+                class="save-button"
+
+                onclick="atualizarPerfil()"
+
+            >
+
+
+                Salvar alterações
+
+
+            </button>
+
+
+
+
+
+        </section>
+
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+    <nav class="bottom-menu">
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irHome()"
+
+        >
+
+
+            <span class="menu-icon">
+
+                🏠
+
+            </span>
+
+
+
+            <span>
+
+                Início
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irBusca()"
+
+        >
+
+
+            <span class="menu-icon">
+
+                🔎
+
+            </span>
+
+
+
+            <span>
+
+                Buscar
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irChat()"
+
+        >
+
+
+            <span class="menu-icon">
+
+                💬
+
+            </span>
+
+
+
+            <span>
+
+                Mensagens
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irPerfil()"
+
+        >
+
+
+            <span class="menu-icon">
+
+                👤
+
+            </span>
+
+
+
+            <span>
+
+                Perfil
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+    </nav>
+
+
+
+
+
+
+
+    <script src="../js/api.js"></script>
+
+
+    <script src="../js/perfil.js"></script>
+
+
+
+</body>
+
+
+
+</html>

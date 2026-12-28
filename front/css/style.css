@@ -1,0 +1,96 @@
+body{
+
+    margin:0;
+
+    height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#F4EEDF;
+
+    font-family:Arial;
+
+}
+
+
+
+.container{
+
+    background:#D5B879;
+
+    width:320px;
+
+    padding:40px;
+
+    border-radius:35px;
+
+    text-align:center;
+
+}
+
+
+
+.logo {
+    width: 200px;
+    height: auto;
+
+    max-width: none;
+
+    object-fit: contain;
+
+    display: block;
+
+    flex-shrink: 0;
+
+    margin: 0 auto;
+}
+
+
+
+input{
+
+
+    width:90%;
+
+    padding:15px;
+
+    margin:10px;
+
+    border-radius:25px;
+
+    border:none;
+
+}
+
+
+
+button{
+
+
+    width:95%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:25px;
+
+    background:#70452C;
+
+    color:white;
+
+    font-size:18px;
+
+}
+
+
+
+a{
+
+    color:#70452C;
+
+}

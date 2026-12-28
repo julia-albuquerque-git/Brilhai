@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Brilhaí
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/home.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+    <main class="home-container">
+
+        <header class="logo-header">
+
+            <img 
+                src="../assets/brilhai.png" 
+                alt="Logo Brilhaí"
+                class="logo-brilhai"
+            >
+
+        </header>
+
+
+
+        <header class="home-header">
+
+
+            <p>
+
+                Olá,
+
+            </p>
+
+
+
+            <h1 id="nomeUsuario">
+
+                Usuário
+
+            </h1>
+
+
+
+        </header>
+
+
+
+
+
+
+
+
+
+        <section class="home-section">
+
+
+            <h2>
+
+                Profissionais próximos
+
+            </h2>
+
+
+
+
+            <div
+
+                id="profissionais"
+
+                class="professional-list"
+
+            >
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+
+
+
+
+        <section class="home-section">
+
+
+            <h2>
+
+                Serviços disponíveis
+
+            </h2>
+
+
+
+
+
+            <div
+
+                id="servicos"
+
+                class="service-list"
+
+            >
+
+
+
+            </div>
+
+
+
+        </section>
+
+        <!-- ===============================
+        ÁREA DO PROFISSIONAL
+        ================================ -->
+
+        <section
+            id="areaProfissional"
+            class="area-profissional"
+            style="display: none;"
+        >
+
+            <div class="profissional-titulo">
+
+                <div class="profissional-icone">
+                    💼
+                </div>
+
+                <div>
+
+                    <h2>
+                        Área do profissional
+                    </h2>
+
+                    <p>
+                        Gerencie os serviços que você oferece
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="profissional-acoes">
+
+                <button
+                    class="botao-profissional"
+                    onclick="irMeusServicos()"
+                >
+
+                    <span class="acao-icone">
+                        📋
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Meus serviços
+                        </strong>
+
+                        <small>
+                            Veja e gerencie seus serviços
+                        </small>
+
+                    </div>
+
+                    <span class="acao-seta">
+                        ›
+                    </span>
+
+                </button>
+
+
+                <button
+                    class="botao-profissional"
+                    onclick="irCadastrarServico()"
+                >
+
+                    <span class="acao-icone">
+                        ＋
+                    </span>
+
+                    <div>
+
+                        <strong>
+                            Criar serviço
+                        </strong>
+
+                        <small>
+                            Cadastre um novo serviço
+                        </small>
+
+                    </div>
+
+                    <span class="acao-seta">
+                        ›
+                    </span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+    <nav class="bottom-menu">
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irHome()"
+
+        >
+
+
+            🏠
+
+
+
+            <span>
+
+                Início
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irBusca()"
+
+        >
+
+
+            🔎
+
+
+
+            <span>
+
+                Buscar
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irChat()"
+
+        >
+
+
+            💬
+
+
+
+            <span>
+
+                Chat
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <div
+
+            class="menu-item"
+
+            onclick="irPerfil()"
+
+        >
+
+
+            👤
+
+
+
+            <span>
+
+                Perfil
+
+            </span>
+
+
+
+        </div>
+
+
+
+
+
+    </nav>
+
+
+
+
+
+
+
+
+
+    <script src="../js/api.js"></script>
+
+
+    <script src="../js/home.js"></script>
+
+
+
+</body>
+
+
+
+</html>

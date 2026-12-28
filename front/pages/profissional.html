@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Perfil do Profissional
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/profissional.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+    <main class="professional-container">
+
+
+
+
+
+
+        <!-- BOTÃO VOLTAR -->
+
+
+        <div class="top-bar">
+
+
+            <button
+
+                class="back-button"
+
+                onclick="voltar()"
+
+            >
+
+
+                ←
+
+
+            </button>
+
+
+
+        </div>
+
+
+
+
+
+
+
+
+
+        <!-- PERFIL PRINCIPAL -->
+
+
+        <section class="profile-card">
+
+
+
+            <div class="profile-image">
+
+
+                👤
+
+
+            </div>
+
+
+
+
+
+            <h1
+
+                class="profile-name"
+
+                id="nome-profissional"
+
+            >
+
+
+                Carregando...
+
+
+            </h1>
+
+
+
+
+
+
+            <p
+
+                class="profile-service"
+
+                id="descricao-profissional"
+
+            >
+
+
+                Aguarde...
+
+
+            </p>
+
+
+
+
+
+
+
+            <div class="rating-box">
+
+
+                ⭐
+
+
+                <span id="nota-profissional">
+
+
+                    0
+
+
+                </span>
+
+
+
+
+            </div>
+
+
+
+
+        </section>
+
+
+
+
+
+
+
+
+
+        <!-- INFORMAÇÕES -->
+
+
+        <section class="info-card">
+
+
+
+            <h2 class="info-title">
+
+
+                Sobre o profissional
+
+
+            </h2>
+
+
+
+
+
+            <p
+
+                class="info-text"
+
+                id="experiencia-profissional"
+
+            >
+
+
+                Carregando...
+
+
+            </p>
+
+
+
+        </section>
+
+
+
+
+
+
+
+
+
+        <section class="info-card">
+
+
+
+            <h2 class="info-title">
+
+
+                Formação
+
+
+            </h2>
+
+
+
+
+
+            <p
+
+                class="info-text"
+
+                id="formacao-profissional"
+
+            >
+
+
+                Carregando...
+
+
+            </p>
+
+
+
+        </section>
+
+
+
+
+
+
+
+
+
+        <!-- AÇÕES -->
+
+
+        <button
+
+            class="action-button"
+
+        >
+
+
+            Conversar
+
+
+        </button>
+
+
+
+
+
+        <button
+
+            class="secondary-button"
+
+        >
+
+
+            Ver avaliações
+
+
+        </button>
+
+
+
+
+
+
+
+
+
+        <!-- AVALIAÇÕES -->
+
+
+        <section class="info-card">
+
+
+
+            <h2 class="info-title">
+
+
+                Avaliações
+
+
+            </h2>
+
+
+
+
+
+            <div id="avaliacoes">
+
+
+
+                <!--
+
+                    Avaliações carregadas futuramente
+
+                -->
+
+
+
+            </div>
+
+
+
+        </section>
+
+
+
+
+
+    </main>
+
+
+
+
+
+
+
+
+
+    <script src="../js/api.js"></script>
+
+
+    <script src="../js/profissional.js"></script>
+
+
+
+
+</body>
+
+
+
+</html>

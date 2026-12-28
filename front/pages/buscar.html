@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Buscar serviços
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/buscar.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<main class="search-container">
+
+
+
+
+
+<header class="search-header">
+
+
+    <h1>
+
+        Buscar
+
+    </h1>
+
+
+
+    <p>
+
+        Encontre profissionais perto de você
+
+    </p>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+<div class="search-box">
+
+
+    <input
+
+
+        type="text"
+
+
+        id="pesquisa"
+
+
+        placeholder="Digite o serviço"
+
+
+    >
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="filters">
+
+
+    <button
+
+        class="filter-button"
+
+        onclick="buscarPorCategoria('Eletricista')"
+
+    >
+
+        Elétrica
+
+    </button>
+
+
+
+
+
+    <button
+
+        class="filter-button"
+
+        onclick="buscarPorCategoria('Manicure')"
+
+    >
+
+        Beleza
+
+    </button>
+
+
+
+
+
+    <button
+
+        class="filter-button"
+
+        onclick="buscarPorCategoria('Pedreiro')"
+
+    >
+
+        Construção
+
+    </button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<section
+
+    class="results"
+
+    id="resultados"
+
+>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+<nav class="bottom-menu">
+
+
+
+    <div
+
+        class="menu-item"
+
+        onclick="irHome()"
+
+    >
+
+
+        <span class="menu-icon">
+
+            🏠
+
+        </span>
+
+
+
+        <span>
+
+            Início
+
+        </span>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <div
+
+        class="menu-item"
+
+        onclick="irBusca()"
+
+    >
+
+
+        <span class="menu-icon">
+
+            🔎
+
+        </span>
+
+
+
+        <span>
+
+            Buscar
+
+        </span>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <div
+
+        class="menu-item"
+
+        onclick="irChat()"
+
+    >
+
+
+        <span class="menu-icon">
+
+            💬
+
+        </span>
+
+
+
+        <span>
+
+            Mensagens
+
+        </span>
+
+
+
+    </div>
+
+
+
+
+
+
+
+    <div
+
+        class="menu-item"
+
+        onclick="irPerfil()"
+
+    >
+
+
+        <span class="menu-icon">
+
+            👤
+
+        </span>
+
+
+
+        <span>
+
+            Perfil
+
+        </span>
+
+
+
+    </div>
+
+
+
+
+
+</nav>
+
+
+
+
+
+
+
+
+<script src="../js/api.js"></script>
+
+
+<script src="../js/buscar.js"></script>
+
+
+
+</body>
+
+
+
+</html>

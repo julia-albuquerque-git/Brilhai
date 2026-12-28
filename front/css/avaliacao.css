@@ -1,0 +1,274 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+
+.review-container {
+
+
+    width: 100%;
+
+
+    max-width: 430px;
+
+
+    min-height: 100vh;
+
+
+    margin: 0 auto;
+
+
+    padding: 25px 20px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+
+.review-header {
+
+
+    text-align: center;
+
+
+    margin-bottom: 25px;
+
+
+
+}
+
+
+
+.review-header h1 {
+
+
+    font-size: 26px;
+
+
+
+}
+
+
+
+.review-header p {
+
+
+    color: #806B59;
+
+
+    margin-top: 8px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CARD
+=========================== */
+
+
+.review-card {
+
+
+    background-color: white;
+
+
+    border-radius: 30px;
+
+
+    padding: 25px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   ESTRELAS
+=========================== */
+
+
+.stars {
+
+
+    display: flex;
+
+
+    justify-content: center;
+
+
+    gap: 10px;
+
+
+    margin: 20px 0;
+
+
+
+}
+
+
+
+
+
+.star {
+
+
+    font-size: 35px;
+
+
+    cursor: pointer;
+
+
+    color: #D8BC7A;
+
+
+
+}
+
+
+
+
+
+.star.active {
+
+
+    color: #D49A00;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   TEXTO
+=========================== */
+
+
+textarea {
+
+
+    width: 100%;
+
+
+    height: 130px;
+
+
+    border: none;
+
+
+    border-radius: 20px;
+
+
+    background-color: #F5EFE3;
+
+
+    padding: 15px;
+
+
+    resize: none;
+
+
+    font-size: 15px;
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+
+.send-button {
+
+
+    width: 100%;
+
+
+    height: 50px;
+
+
+    border: none;
+
+
+    border-radius: 30px;
+
+
+    background-color: #70452C;
+
+
+    color: white;
+
+
+    font-size: 17px;
+
+
+    margin-top: 20px;
+
+
+
+}

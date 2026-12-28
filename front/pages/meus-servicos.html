@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meus Serviços - Brilha Aí</title>
+
+    <link rel="stylesheet" href="../css/meus-servicos.css">
+</head>
+
+<body>
+
+    <main class="meus-servicos-container">
+
+        <header class="topo">
+
+            <button
+                class="botao-voltar"
+                onclick="voltar()"
+                aria-label="Voltar"
+            >
+                ←
+            </button>
+
+            <div class="titulo-area">
+                <h1>Meus serviços</h1>
+                <p>Gerencie os serviços que você oferece</p>
+            </div>
+
+        </header>
+
+
+        <section class="acoes">
+
+            <button
+                class="botao-novo"
+                onclick="cadastrarServico()"
+            >
+                <span>+</span>
+                Novo serviço
+            </button>
+
+        </section>
+
+
+        <section
+            id="listaServicos"
+            class="lista-servicos"
+        >
+
+            <div class="carregando">
+                Carregando seus serviços...
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/meus-servicos.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,341 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+
+.chat-container {
+
+
+    width: 100%;
+
+
+    max-width: 430px;
+
+
+    height: 100vh;
+
+
+    margin: 0 auto;
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+
+.chat-header {
+
+
+    height: 80px;
+
+
+    background-color: white;
+
+
+    display: flex;
+
+
+    align-items: center;
+
+
+    padding: 20px;
+
+
+    border-radius: 0 0 25px 25px;
+
+
+
+}
+
+
+
+.back-button {
+
+
+    width: 40px;
+
+
+    height: 40px;
+
+
+    border-radius: 50%;
+
+
+    border: none;
+
+
+    background-color: #D8BC7A;
+
+
+    font-size: 20px;
+
+
+
+}
+
+
+
+.chat-user {
+
+
+    margin-left: 15px;
+
+
+}
+
+
+
+.chat-user h2 {
+
+
+    font-size: 18px;
+
+
+
+}
+
+
+
+.chat-user p {
+
+
+    color: #806B59;
+
+
+    font-size: 13px;
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   ÁREA DAS MENSAGENS
+=========================== */
+
+
+.messages {
+
+
+    flex: 1;
+
+
+    padding: 20px;
+
+
+    overflow-y: auto;
+
+
+
+}
+
+
+
+
+
+.message {
+
+
+    max-width: 75%;
+
+
+    padding: 12px 15px;
+
+
+    border-radius: 20px;
+
+
+    margin-bottom: 15px;
+
+
+    font-size: 14px;
+
+
+
+}
+
+
+
+
+
+.sent {
+
+
+    background-color: #70452C;
+
+
+    color: white;
+
+
+    margin-left: auto;
+
+
+    border-bottom-right-radius: 5px;
+
+
+
+}
+
+
+
+
+
+.received {
+
+
+    background-color: white;
+
+
+    margin-right: auto;
+
+
+    border-bottom-left-radius: 5px;
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   CAMPO DE ENVIO
+=========================== */
+
+
+.send-area {
+
+
+    background-color: white;
+
+
+    padding: 15px;
+
+
+    display: flex;
+
+
+    gap: 10px;
+
+
+    border-radius: 25px 25px 0 0;
+
+
+
+}
+
+
+
+
+
+.send-area input {
+
+
+    flex: 1;
+
+
+    height: 45px;
+
+
+    border-radius: 25px;
+
+
+    border: none;
+
+
+    background-color: #F5EFE3;
+
+
+    padding: 0 15px;
+
+
+}
+
+
+
+
+
+.send-button {
+
+
+    width: 45px;
+
+
+    height: 45px;
+
+
+    border-radius: 50%;
+
+
+    border: none;
+
+
+    background-color: #70452C;
+
+
+    color: white;
+
+
+    font-size: 18px;
+
+
+
+}

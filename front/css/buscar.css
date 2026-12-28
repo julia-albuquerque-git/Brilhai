@@ -1,0 +1,453 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+
+.search-container {
+
+
+    width: 100%;
+
+
+    max-width: 430px;
+
+
+    min-height: 100vh;
+
+
+    margin: 0 auto;
+
+
+    padding: 20px;
+
+
+    padding-bottom: 90px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+
+.search-header {
+
+
+    margin-bottom: 20px;
+
+
+
+}
+
+
+
+.search-header h1 {
+
+
+    font-size: 26px;
+
+
+
+}
+
+
+
+.search-header p {
+
+
+    color: #806B59;
+
+
+    margin-top: 5px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   BARRA DE BUSCA
+=========================== */
+
+
+.search-box {
+
+
+    background-color: white;
+
+
+    height: 50px;
+
+
+    border-radius: 30px;
+
+
+    display: flex;
+
+
+    align-items: center;
+
+
+    padding: 0 20px;
+
+
+    margin-bottom: 20px;
+
+
+
+}
+
+
+
+
+
+.search-box input {
+
+
+    width: 100%;
+
+
+    border: none;
+
+
+    outline: none;
+
+
+    font-size: 15px;
+
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+   FILTROS
+=========================== */
+
+
+.filters {
+
+
+    display: flex;
+
+
+    gap: 10px;
+
+
+    overflow-x: auto;
+
+
+    margin-bottom: 25px;
+
+
+
+}
+
+
+
+
+
+.filter-button {
+
+
+    border: none;
+
+
+    background-color: #D8BC7A;
+
+
+    padding: 10px 20px;
+
+
+    border-radius: 20px;
+
+
+    color: #4A2E20;
+
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+   RESULTADOS
+=========================== */
+
+
+.results {
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    gap: 15px;
+
+
+
+}
+
+
+
+
+
+
+
+.result-card {
+
+
+    background-color: white;
+
+
+    border-radius: 25px;
+
+
+    padding: 15px;
+
+
+    display: flex;
+
+
+    align-items: center;
+
+
+
+}
+
+
+
+
+
+.result-image {
+
+
+    width: 70px;
+
+
+    height: 70px;
+
+
+    border-radius: 50%;
+
+
+    background-color: #D8BC7A;
+
+
+    display: flex;
+
+
+    align-items: center;
+
+
+    justify-content: center;
+
+
+    font-size: 30px;
+
+
+    margin-right: 15px;
+
+
+
+}
+
+
+
+
+
+.result-info h3 {
+
+
+    font-size: 17px;
+
+
+
+}
+
+
+
+
+
+.result-info p {
+
+
+    font-size: 14px;
+
+
+    color: #806B59;
+
+
+
+}
+
+
+
+
+
+
+
+.result-button {
+
+
+    margin-top: 8px;
+
+
+    background-color: #70452C;
+
+
+    color: white;
+
+
+    border: none;
+
+
+    border-radius: 20px;
+
+
+    padding: 8px 15px;
+
+
+
+}
+
+
+
+
+
+
+/* ===========================
+   MENU
+=========================== */
+
+
+.bottom-menu {
+
+
+    position: fixed;
+
+
+    bottom: 0;
+
+
+    left: 50%;
+
+
+    transform: translateX(-50%);
+
+
+    width: 100%;
+
+
+    max-width: 430px;
+
+
+    height: 75px;
+
+
+    background-color: white;
+
+
+    border-radius: 30px 30px 0 0;
+
+
+    display: flex;
+
+
+    justify-content: space-around;
+
+
+    align-items: center;
+
+
+
+}
+
+
+
+.menu-item {
+
+
+    display: flex;
+
+
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+    font-size: 12px;
+
+
+
+}
+
+
+
+.menu-icon {
+
+
+    font-size: 22px;
+
+
+
+}

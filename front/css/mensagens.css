@@ -1,0 +1,195 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5EFE3;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #4A2E20;
+}
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+.mensagens-container {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* ===========================
+   CABEÇALHO
+=========================== */
+
+.mensagens-header {
+    background-color: white;
+
+    min-height: 90px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 20px;
+
+    border-radius: 0 0 25px 25px;
+
+    gap: 15px;
+}
+
+.mensagens-header h1 {
+    font-size: 22px;
+}
+
+.mensagens-header p {
+    margin-top: 4px;
+
+    color: #806B59;
+
+    font-size: 13px;
+}
+
+
+/* ===========================
+   BOTÃO VOLTAR
+=========================== */
+
+.back-button {
+    width: 40px;
+    height: 40px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    color: #4A2E20;
+
+    font-size: 22px;
+
+    cursor: pointer;
+}
+
+
+/* ===========================
+   LISTA
+=========================== */
+
+.lista-conversas {
+    padding: 20px;
+}
+
+
+/* ===========================
+   CONVERSA
+=========================== */
+
+.conversa-card {
+    width: 100%;
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 16px;
+
+    margin-bottom: 12px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 14px;
+
+    cursor: pointer;
+
+    transition: transform 0.15s ease;
+}
+
+.conversa-card:hover {
+    transform: scale(1.01);
+}
+
+
+/* ===========================
+   ÍCONE
+=========================== */
+
+.conversa-avatar {
+    width: 50px;
+    height: 50px;
+
+    min-width: 50px;
+
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+}
+
+
+/* ===========================
+   INFORMAÇÕES
+=========================== */
+
+.conversa-info {
+    flex: 1;
+
+    min-width: 0;
+}
+
+.conversa-nome {
+    font-size: 16px;
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+}
+
+.conversa-status {
+    font-size: 13px;
+
+    color: #806B59;
+}
+
+
+/* ===========================
+   SETA
+=========================== */
+
+.conversa-arrow {
+    font-size: 20px;
+
+    color: #806B59;
+}
+
+
+/* ===========================
+   MENSAGENS
+=========================== */
+
+.carregando,
+.sem-conversas,
+.erro {
+    text-align: center;
+
+    padding: 30px 15px;
+
+    color: #806B59;
+}

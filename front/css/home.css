@@ -1,0 +1,780 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+}
+
+
+/* ===========================
+   CONTAINER PRINCIPAL MOBILE
+=========================== */
+
+.home-container {
+    width: 100%;
+
+    max-width: 430px;
+
+    min-height: 100vh;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+    /*
+       Espaço para a barra inferior
+       não cobrir o conteúdo.
+    */
+    padding-bottom: 100px;
+}
+
+
+/* ===========================
+   TOPO DA HOME
+=========================== */
+
+.header-home {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 20px;
+
+    /*
+       Impede o conteúdo do cabeçalho
+       de ser espremido.
+    */
+    flex-shrink: 0;
+}
+
+
+/* ===========================
+   LOGO
+=========================== */
+
+.logo-home {
+    width: 150px;
+
+    height: 50px;
+
+    max-width: 150px;
+
+    object-fit: contain;
+
+    object-position: left center;
+
+    display: block;
+
+    flex-shrink: 0;
+}
+
+
+/* ===========================
+   BOTÃO DE PERFIL
+=========================== */
+
+.profile-button {
+    width: 45px;
+
+    height: 45px;
+
+    min-width: 45px;
+
+    min-height: 45px;
+
+    max-width: 45px;
+
+    max-height: 45px;
+
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 22px;
+
+    flex-shrink: 0;
+}
+
+
+/* ===========================
+   SAUDAÇÃO
+=========================== */
+
+.greeting {
+    margin-bottom: 20px;
+}
+
+.greeting h1 {
+    font-size: 24px;
+
+    color: #4A2E20;
+}
+
+.greeting p {
+    margin-top: 5px;
+
+    color: #806B59;
+}
+
+
+/* ===========================
+   BARRA DE PESQUISA
+=========================== */
+
+.search-container {
+    width: 100%;
+
+    height: 50px;
+
+    min-height: 50px;
+
+    background-color: white;
+
+    border-radius: 30px;
+
+    display: flex;
+
+    align-items: center;
+
+    padding: 0 20px;
+
+    margin-bottom: 25px;
+
+    flex-shrink: 0;
+}
+
+.search-container input {
+    border: none;
+
+    outline: none;
+
+    width: 100%;
+
+    min-width: 0;
+
+    font-size: 15px;
+
+    background: transparent;
+}
+
+
+/* ===========================
+   TÍTULOS DAS SEÇÕES
+=========================== */
+
+.section-title {
+    font-size: 20px;
+
+    font-weight: bold;
+
+    margin-bottom: 15px;
+}
+
+
+/* ===========================
+   CATEGORIAS
+=========================== */
+
+.categories-container {
+    display: flex;
+
+    gap: 15px;
+
+    overflow-x: auto;
+
+    margin-bottom: 30px;
+
+    /*
+       Impede que os cards diminuam
+       para caber na tela.
+    */
+    flex-shrink: 0;
+}
+
+.category-card {
+    min-width: 90px;
+
+    width: 90px;
+
+    height: 90px;
+
+    min-height: 90px;
+
+    background-color: #D8BC7A;
+
+    border-radius: 25px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    align-items: center;
+
+    text-align: center;
+
+    flex-shrink: 0;
+}
+
+.category-icon {
+    font-size: 30px;
+
+    margin-bottom: 5px;
+
+    line-height: 1;
+}
+
+.category-name {
+    font-size: 13px;
+}
+
+
+/* ===========================
+   SERVIÇOS
+=========================== */
+
+.services-container {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+
+    margin-bottom: 30px;
+}
+
+.service-card {
+    background-color: white;
+
+    border-radius: 25px;
+
+    padding: 18px;
+}
+
+.service-card h3 {
+    font-size: 18px;
+
+    margin-bottom: 8px;
+}
+
+.service-card p {
+    font-size: 14px;
+
+    color: #806B59;
+}
+
+.service-price {
+    margin-top: 10px;
+
+    font-weight: bold;
+
+    color: #70452C;
+}
+
+
+/* ===========================
+   PROFISSIONAIS
+=========================== */
+
+.professionals-container {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 15px;
+}
+
+.professional-card {
+    background-color: white;
+
+    border-radius: 25px;
+
+    padding: 15px;
+
+    display: flex;
+
+    align-items: center;
+}
+
+.professional-image {
+    width: 75px;
+
+    height: 75px;
+
+    min-width: 75px;
+
+    min-height: 75px;
+
+    max-width: 75px;
+
+    max-height: 75px;
+
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 35px;
+
+    margin-right: 15px;
+
+    flex-shrink: 0;
+}
+
+.professional-info {
+    min-width: 0;
+}
+
+.professional-info h3 {
+    font-size: 17px;
+
+    margin-bottom: 5px;
+}
+
+.professional-info p {
+    font-size: 14px;
+
+    color: #806B59;
+}
+
+.rating {
+    margin-top: 8px;
+
+    color: #D49A00;
+}
+
+
+/* ===========================
+   BOTÃO
+=========================== */
+
+.primary-button {
+    background-color: #70452C;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 25px;
+
+    padding: 10px 20px;
+
+    margin-top: 10px;
+
+    cursor: pointer;
+}
+
+
+/* ===========================
+   MENU INFERIOR
+=========================== */
+
+.bottom-menu {
+    position: fixed;
+
+    bottom: 0;
+
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    width: 100%;
+
+    max-width: 430px;
+
+    height: 75px;
+
+    min-height: 75px;
+
+    max-height: 75px;
+
+    background-color: white;
+
+    border-radius: 30px 30px 0 0;
+
+    display: flex;
+
+    justify-content: space-around;
+
+    align-items: center;
+
+    /*
+       Fica acima dos outros elementos.
+    */
+    z-index: 1000;
+
+    /*
+       Impede a barra de mudar de tamanho.
+    */
+    flex-shrink: 0;
+
+    padding: 0 10px;
+}
+
+
+/* ===========================
+   ITEM DO MENU
+=========================== */
+
+.menu-item {
+    width: 60px;
+
+    min-width: 60px;
+
+    max-width: 60px;
+
+    height: 60px;
+
+    min-height: 60px;
+
+    max-height: 60px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 12px;
+
+    color: #70452C;
+
+    text-decoration: none;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+}
+
+
+/* ===========================
+   ÍCONE DO MENU
+=========================== */
+
+.menu-icon {
+    width: 26px;
+
+    height: 26px;
+
+    min-width: 26px;
+
+    min-height: 26px;
+
+    max-width: 26px;
+
+    max-height: 26px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 22px;
+
+    line-height: 1;
+
+    margin-bottom: 3px;
+
+    flex-shrink: 0;
+}
+
+
+/* ===========================
+   TEXTO DO MENU
+=========================== */
+
+.menu-item span:not(.menu-icon) {
+    line-height: 14px;
+
+    white-space: nowrap;
+
+    flex-shrink: 0;
+}
+
+
+/* ===============================
+   ÁREA DO PROFISSIONAL
+=============================== */
+
+.area-profissional {
+    margin-top: 30px;
+
+    margin-bottom: 30px;
+
+    background-color: white;
+
+    border-radius: 25px;
+
+    padding: 20px;
+}
+
+
+/* ===============================
+   TÍTULO DA ÁREA PROFISSIONAL
+=============================== */
+
+.profissional-titulo {
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.profissional-icone {
+    width: 48px;
+
+    height: 48px;
+
+    min-width: 48px;
+
+    min-height: 48px;
+
+    max-width: 48px;
+
+    max-height: 48px;
+
+    border-radius: 15px;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 23px;
+
+    flex-shrink: 0;
+}
+
+.profissional-titulo h2 {
+    font-size: 18px;
+
+    margin: 0;
+}
+
+.profissional-titulo p {
+    margin-top: 4px;
+
+    font-size: 12px;
+
+    color: #806B59;
+}
+
+
+/* ===============================
+   BOTÕES PROFISSIONAL
+=============================== */
+
+.profissional-acoes {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 10px;
+}
+
+.botao-profissional {
+    width: 100%;
+
+    min-height: 66px;
+
+    border: none;
+
+    border-radius: 16px;
+
+    background-color: #F5EFE3;
+
+    padding: 14px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    text-align: left;
+
+    color: #4A2E20;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+.botao-profissional:hover {
+    transform: scale(1.01);
+}
+
+
+/* ===============================
+   ÍCONE DA AÇÃO
+=============================== */
+
+.acao-icone {
+    width: 38px;
+
+    height: 38px;
+
+    min-width: 38px;
+
+    min-height: 38px;
+
+    max-width: 38px;
+
+    max-height: 38px;
+
+    border-radius: 12px;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    font-size: 19px;
+
+    line-height: 1;
+
+    flex-shrink: 0;
+}
+
+
+/* ===============================
+   TEXTO DA AÇÃO
+=============================== */
+
+.botao-profissional div {
+    flex: 1;
+
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+.botao-profissional strong {
+    font-size: 14px;
+}
+
+.botao-profissional small {
+    font-size: 11px;
+
+    color: #806B59;
+}
+
+
+/* ===============================
+   SETA
+=============================== */
+
+.acao-seta {
+    width: 22px;
+
+    height: 22px;
+
+    min-width: 22px;
+
+    min-height: 22px;
+
+    max-width: 22px;
+
+    max-height: 22px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 22px;
+
+    line-height: 1;
+
+    color: #806B59;
+
+    flex-shrink: 0;
+}
+
+
+/* ===========================
+   TABLET / DESKTOP
+=========================== */
+
+@media (min-width: 600px) {
+
+    .home-container {
+        margin-top: 20px;
+
+        border-radius: 30px;
+    }
+
+}
+
+.logo-header {
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 20px 0 10px;
+
+}
+
+
+.logo-brilhai {
+
+    width: 150px;
+
+    height: auto;
+
+    object-fit: contain;
+
+}

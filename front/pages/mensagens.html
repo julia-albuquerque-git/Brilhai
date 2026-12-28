@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Mensagens - Brilha Aí</title>
+
+    <link rel="stylesheet" href="../css/mensagens.css">
+</head>
+
+<body>
+
+    <main class="mensagens-container">
+
+        <!-- CABEÇALHO -->
+        <header class="mensagens-header">
+
+            <button
+                class="back-button"
+                onclick="voltar()"
+            >
+                ←
+            </button>
+
+            <div>
+                <h1>Mensagens</h1>
+                <p>Suas conversas</p>
+            </div>
+
+        </header>
+
+
+        <!-- LISTA DE CONVERSAS -->
+        <section
+            id="listaConversas"
+            class="lista-conversas"
+        >
+
+            <p class="carregando">
+                Carregando conversas...
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="../js/api.js"></script>
+    <script src="../js/mensagens.js"></script>
+
+</body>
+
+</html>

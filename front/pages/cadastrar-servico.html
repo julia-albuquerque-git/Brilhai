@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Cadastrar Serviço
+
+    </title>
+
+
+
+    <link rel="stylesheet" href="../css/cadastrar-servico.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+<main class="service-container">
+
+
+
+
+
+<header class="service-header">
+
+
+    <h1>
+
+        Novo serviço
+
+    </h1>
+
+
+
+    <p>
+
+        Divulgue seu trabalho no Brilhaí
+
+    </p>
+
+
+
+</header>
+
+
+
+
+
+
+
+
+<section class="service-card">
+
+
+
+
+
+
+<div class="form-group">
+
+
+    <label>
+
+        Nome do serviço
+
+    </label>
+
+
+
+    <input
+
+        type="text"
+
+        id="titulo"
+
+        placeholder="Ex: Manutenção elétrica"
+
+    >
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+    <label>
+
+        Categoria
+
+    </label>
+
+
+
+    <select id="categoria">
+
+
+        <option value="">Selecione</option>
+
+
+        <option value="1">
+
+            Construção
+
+        </option>
+
+
+
+        <option value="2">
+
+            Beleza
+
+        </option>
+
+
+
+        <option value="3">
+
+            Elétrica
+
+        </option>
+
+
+    </select>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+    <label>
+
+        Descrição
+
+    </label>
+
+
+
+    <textarea
+
+        id="descricao"
+
+        placeholder="Explique seu serviço"
+
+    ></textarea>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="form-group">
+
+
+    <label>
+
+        Preço
+
+    </label>
+
+
+
+    <input
+
+        type="number"
+
+        id="preco"
+
+        placeholder="R$"
+
+    >
+
+
+</div>
+
+
+
+
+
+
+
+<button
+
+    class="save-button"
+
+    onclick="cadastrarServico()"
+
+>
+
+
+Cadastrar serviço
+
+
+</button>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+<script src="../js/api.js"></script>
+
+
+<script src="../js/cadastrar-servico.js"></script>
+
+
+
+</body>
+
+
+
+</html>

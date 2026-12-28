@@ -1,0 +1,370 @@
+/* ===========================
+   CONFIGURAÇÕES GERAIS
+=========================== */
+
+
+* {
+
+    margin: 0;
+
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+
+body {
+
+    background-color: #F5EFE3;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: #4A2E20;
+
+}
+
+
+
+
+
+/* ===========================
+   CONTAINER PRINCIPAL
+=========================== */
+
+
+.professional-container {
+
+    width: 100%;
+
+    max-width: 430px;
+
+    min-height: 100vh;
+
+    margin: 0 auto;
+
+    padding: 20px;
+
+    padding-bottom: 40px;
+
+}
+
+
+
+
+
+/* ===========================
+   TOPO
+=========================== */
+
+
+.top-bar {
+
+
+    display: flex;
+
+    align-items: center;
+
+    margin-bottom: 25px;
+
+
+}
+
+
+
+.back-button {
+
+
+    width: 40px;
+
+    height: 40px;
+
+    border-radius: 50%;
+
+    border: none;
+
+    background-color: #D8BC7A;
+
+    font-size: 20px;
+
+}
+
+
+
+
+
+/* ===========================
+   PERFIL DO PROFISSIONAL
+=========================== */
+
+
+.profile-card {
+
+
+    background-color: white;
+
+    border-radius: 30px;
+
+    padding: 25px;
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+
+}
+
+
+
+.profile-image {
+
+
+    width: 120px;
+
+    height: 120px;
+
+    border-radius: 50%;
+
+    background-color: #D8BC7A;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    margin: 0 auto 15px auto;
+
+    font-size: 50px;
+
+
+}
+
+
+
+.profile-name {
+
+
+    font-size: 24px;
+
+    margin-bottom: 8px;
+
+
+}
+
+
+
+.profile-service {
+
+
+    color: #806B59;
+
+    font-size: 15px;
+
+}
+
+
+
+
+
+/* ===========================
+   AVALIAÇÃO
+=========================== */
+
+
+.rating-box {
+
+
+    margin-top: 15px;
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    color: #D49A00;
+
+    font-size: 18px;
+
+
+}
+
+
+
+
+
+/* ===========================
+   INFORMAÇÕES
+=========================== */
+
+
+.info-card {
+
+
+    background-color: white;
+
+    border-radius: 25px;
+
+    padding: 20px;
+
+    margin-bottom: 15px;
+
+
+}
+
+
+
+.info-title {
+
+
+    font-size: 18px;
+
+    font-weight: bold;
+
+    margin-bottom: 10px;
+
+
+}
+
+
+
+.info-text {
+
+
+    font-size: 15px;
+
+    color: #806B59;
+
+    line-height: 1.5;
+
+
+}
+
+
+
+
+
+/* ===========================
+   BOTÕES
+=========================== */
+
+
+.action-button {
+
+
+    width: 100%;
+
+    height: 50px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background-color: #70452C;
+
+    color: white;
+
+    font-size: 17px;
+
+    margin-top: 10px;
+
+
+}
+
+
+
+.secondary-button {
+
+
+    width: 100%;
+
+    height: 50px;
+
+    border-radius: 30px;
+
+    border: 2px solid #70452C;
+
+    background-color: transparent;
+
+    color: #70452C;
+
+    font-size: 17px;
+
+    margin-top: 10px;
+
+
+}
+
+
+
+
+
+/* ===========================
+   AVALIAÇÕES
+=========================== */
+
+
+.review-card {
+
+
+    background-color: white;
+
+    border-radius: 20px;
+
+    padding: 15px;
+
+    margin-top: 10px;
+
+
+}
+
+
+
+.review-user {
+
+
+    font-weight: bold;
+
+    margin-bottom: 5px;
+
+
+}
+
+
+
+.review-text {
+
+
+    color: #806B59;
+
+    font-size: 14px;
+
+
+}
+
+
+
+
+
+/* ===========================
+   TELAS MAIORES
+=========================== */
+
+
+@media (min-width: 600px) {
+
+
+    .professional-container {
+
+
+        margin-top: 20px;
+
+        border-radius: 30px;
+
+
+    }
+
+
+}

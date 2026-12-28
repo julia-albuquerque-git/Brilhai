@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+
+<head>
+
+
+    <meta charset="UTF-8">
+
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+    <title>
+
+        Conversa
+
+    </title>
+
+
+
+
+    <link rel="stylesheet" href="../css/chat.css">
+
+
+</head>
+
+
+
+<body>
+
+
+
+
+<main class="chat-container">
+
+
+
+
+
+    <!-- CABEÇALHO -->
+
+
+    <header class="chat-header">
+
+
+        <button
+
+            class="back-button"
+
+            onclick="voltar()"
+
+        >
+
+
+            ←
+
+
+        </button>
+
+
+
+
+
+        <div class="chat-user">
+
+
+            <h2 id="nomeUsuario">
+
+
+                Profissional
+
+
+            </h2>
+
+
+
+            <p>
+
+
+                Online
+
+
+            </p>
+
+
+
+        </div>
+
+
+
+
+    </header>
+
+
+
+
+
+
+
+
+
+    <!-- MENSAGENS -->
+
+
+    <section
+
+        class="messages"
+
+        id="mensagens"
+
+    >
+
+
+
+        <!-- mensagens carregadas pelo JS -->
+
+
+
+    </section>
+
+
+
+
+
+
+
+
+
+    <!-- ENVIO -->
+
+
+    <footer class="send-area">
+
+
+
+        <input
+
+            type="text"
+
+            id="textoMensagem"
+
+            placeholder="Digite uma mensagem..."
+
+        >
+
+
+
+
+
+        <button
+
+            class="send-button"
+
+            onclick="enviarMensagem()"
+
+        >
+
+
+            ➤
+
+
+        </button>
+
+
+
+
+    </footer>
+
+
+
+
+
+</main>
+
+
+
+
+
+
+
+
+<script src="../js/api.js"></script>
+
+
+<script src="../js/chat.js"></script>
+
+
+
+</body>
+
+
+
+</html>
